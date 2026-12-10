@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "522003465382",
+    "project_id": "bike-community-app-40540",
+    "storage_bucket": "bike-community-app-40540.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522003465382:android:a8af40fca0cde242846067",
+        "android_client_info": {
+          "package_name": "com.example.bike_community_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-6aqXvcr4Q5FKR3raDQMuRDTugz78EME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
